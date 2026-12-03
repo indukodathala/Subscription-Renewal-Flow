@@ -54,5 +54,4 @@ Contract 00000102 (29 days to expiry) met the 30-day condition. The Flow created
 - Manager alert and auto-created Renewal Opportunity
 - Dashboard of upcoming renewals
 
-## Author
-Kodathala Indu
+
